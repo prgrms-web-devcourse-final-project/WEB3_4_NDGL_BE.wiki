@@ -62,3 +62,4 @@
 
 ### 이미지
 - [이미지 업로드 완료 알림](https://github.com/prgrms-web-devcourse-final-project/WEB3_4_NDGL_BE/wiki/%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%97%85%EB%A1%9C%EB%93%9C-%EC%99%84%EB%A3%8C-%EC%95%8C%EB%A6%BC) 
+- [Presigned URL 요청](https://github.com/prgrms-web-devcourse-final-project/WEB3_4_NDGL_BE/wiki/Presigned-URL-%EC%9A%94%EC%B2%AD) 

@@ -10,15 +10,15 @@
 
 | **Header** | **Type** | **Description**           |
 | --- | --- |---------------------------|
-| Content-Type | String | application/json, requied |
+| Content-Type | String | **application/json**<br> requied |
 
 ## Body
 
 | Key | Type | Description |
 | --- | --- | --- |
-| referenceId | Integer | 이미지 참조 객체 ID (예: 게시글 ID). required |
-| imageUsage | String(enum) | 이미지 참조 타입. 예: POST  required |
-| imageExtensions | Array(String) | 이미지 확장자 required |
+| referenceId | Integer | 이미지 참조 객체 ID (예: 게시글 ID). <br> required |
+| imageUsage | String(enum) | 이미지 참조 타입. 예: POST  <br> required |
+| imageExtensions | Array(String) | 이미지 확장자 <br> required |
 
 Example
 

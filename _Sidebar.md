@@ -1,5 +1,3 @@
-## API 명세서
-
 ### 유저, 인증
 - [로그인](https://github.com/prgrms-web-devcourse-final-project/WEB3_4_NDGL_BE/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)  
 - [로그아웃](https://github.com/prgrms-web-devcourse-final-project/WEB3_4_NDGL_BE/wiki/%EB%A1%9C%EA%B7%B8%EC%95%84%EC%9B%83)  
